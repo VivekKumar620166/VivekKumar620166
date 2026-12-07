@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Vivek Kumar 👋</h1>
+<h1 align="center">Hi, I'm Vivek Kumar Rai 👋</h1>
 <h3 align="center">Senior Mobile Engineer — Flutter &amp; Native Android (Kotlin)</h3>
 
 <p align="center">
