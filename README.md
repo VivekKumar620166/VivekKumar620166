@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Vivek Kumar Rai 👋</h1>
+<h1 align="center">Hi, I'm Vivek Kumar 👋</h1>
 <h3 align="center">Software Engineer — Flutter &amp; Native Android (Kotlin)</h3>
 
 <p align="center">
@@ -30,7 +30,7 @@
 | [**PulseTrade**](https://github.com/VivekKumar620166/PulseTrade) | Kotlin · Compose | Realtime fintech trading app with WebSocket streams and Clean Architecture. |
 | [**FieldSync-CRM**](https://github.com/VivekKumar620166/FieldSync-CRM) | Kotlin · Room · WorkManager | Offline-first multi-module Android CRM with a Room outbox sync engine. |
 | [**MarketPulse-Store**](https://github.com/VivekKumar620166/MarketPulse-Store) | Flutter · BLoC | Quick-commerce & B2B storefront — SWR caching and a unified design system. |
-| [**omni_store**](https://github.com/VivekKumar620166/omni_store) | Dart · Flutter | Reusable Flutter storefront/catalog package (MIT-licensed). |
+| [**omni_store**](https://github.com/VivekKumar620166/omni_store) | Dart · Flutter | Offline-first encrypted storage engine for Flutter (Drift/SQLCipher, AES-256-GCM backups & priority outbox). |
 
 ## 🛠️ Toolbox
 Kotlin · Jetpack Compose · Hilt · Room · Coroutines &amp; Flow · WorkManager · Flutter · Dart · BLoC · Dio · KMP · Git · GitHub Actions
