@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Vivek Kumar Rai 👋</h1>
-<h3 align="center">Senior Mobile Engineer — Flutter &amp; Native Android (Kotlin)</h3>
+<h3 align="center">Software Engineer — Flutter &amp; Native Android (Kotlin)</h3>
 
 <p align="center">
   I build production-grade, <strong>offline-first</strong> mobile systems with Clean Architecture,
